@@ -163,17 +163,6 @@ a.link2 {
   'FILL' 1,
 }
 
-.body-buttonperimiter-right{
-margin-right: 50px;
-  padding: 30px 60px;
-  border-width: 0px;
-  color: white;
-  font-family: 'Ubuntu';
-  text-align: right;
-  border-radius: 0px;
-  cursor: default;
-}
-
 
 .material-symbols-outlined {
 
@@ -217,7 +206,6 @@ margin-right: 50px;
   font-variation-settings:
   'FILL' 1,
 }
-
 
 
 footer {
